@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Allowed Parking", "type": "allowed" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-122.342, 47.610],
+          [-122.342, 47.600],
+          [-122.325, 47.600],
+          [-122.325, 47.610],
+          [-122.342, 47.610]
+        ]]
+      }
+    }
+  ]
+}

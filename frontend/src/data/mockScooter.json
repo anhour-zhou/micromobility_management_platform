@@ -1,0 +1,5 @@
+[
+  { "id": "S-101", "lat": 47.6097, "lng": -122.3331, "battery": 0.73, "status": "parked" },
+  { "id": "S-102", "lat": 47.6038, "lng": -122.3303, "battery": 0.41, "status": "active" },
+  { "id": "S-103", "lat": 47.6122, "lng": -122.3209, "battery": 0.88, "status": "parked" }
+]
